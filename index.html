@@ -1,0 +1,21 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#040711">
+<meta name="description" content="A little sky full of wishes, made just for Syifaa.">
+<title>Happy New Year, Syifaa Cantikk Sayangg</title>
+<style>
+*{box-sizing:border-box}html,body{width:100%;height:100%;margin:0;background:#040711;overflow:hidden}
+body{font-family:Georgia,serif}canvas{display:block;width:100%;height:100%;position:fixed;inset:0}
+#replay{position:fixed;left:50%;bottom:max(24px,env(safe-area-inset-bottom));transform:translateX(-50%);border:1px solid #f9ce8866;background:rgba(7,10,22,.64);color:#ffe3b2;font:14px system-ui,sans-serif;letter-spacing:.06em;border-radius:99px;padding:11px 21px;backdrop-filter:blur(12px);cursor:pointer;opacity:0;visibility:hidden;transition:opacity .65s;white-space:nowrap}
+#replay.show{opacity:1;visibility:visible}#replay:focus-visible{outline:2px solid #ffdc90}
+</style>
+</head>
+<body>
+<canvas id="show" role="img" aria-label="Pertunjukan kembang api malam di atas kota. Happy New Year, Syifaa Cantikk Sayangg."></canvas>
+<button id="replay" type="button">Putar lagi ♡</button>
+<script src="show.js"></script>
+</body>
+</html>
